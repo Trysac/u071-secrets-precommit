@@ -1,6 +1,5 @@
 # secrets-precommit
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/Trysac/u071-secrets-precommit.svg)](https://pkg.go.dev/github.com/Trysac/u071-secrets-precommit)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u071-secrets-precommit/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u071-secrets-precommit/actions/workflows/ci.yml)
 
