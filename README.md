@@ -69,6 +69,10 @@ CLI: `secrets-precommit [--config FILE] [--format text|json] [--no-defaults] [--
 
 gitleaks is broader than this utility: it covers more rules and history scanning. This utility is narrower and aims to be fast on staged files with no runtime dependencies. detect-secrets needs Python, which this utility avoids.
 
+## Agent skill
+
+`skill/secrets-precommit/` is an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. Copy the folder into your agent's skills directory and ask it to check files for secrets. It bundles the ten rules in a standalone Python script (`scripts/scan_secrets.py`) with the same output format, redaction and exit codes as the CLI, so it needs no Go toolchain, no installation and no network. `references/` documents the rules, the JSON configuration and how to wire your own pre-commit hook. The script uses the Python regex engine, so team patterns are limited to RE2-compatible syntax.
+
 ## Security
 
 The threat model, the defended cases and the known limits are described in [security](docs/SECURITY.md).
